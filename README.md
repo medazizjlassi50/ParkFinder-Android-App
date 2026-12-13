@@ -52,7 +52,7 @@ The application is organized into different Android Activities:
 
 ##  Team Members
 
-This project is developed by a team of 6 students as part of the Mobile Development course.
+This project is developed by mohamed aziz jlassi
 
 ##  Academic Project
 
